@@ -8,7 +8,7 @@ You’re the optimiser. Start by fitting a straight line by hand. Reach R² ≥ 
 
 ### [Little tools](https://github.com/Alicimo/tools)
 
-I keep a [collection of small web tools](https://tiefenbacher.dev/tools/) for drawing Mermaid diagrams, finding an open wine tavern and playing Snake with `hjkl`.
+I like seeing how much I can squeeze into a single HTML file. My [collection of little web tools](https://tiefenbacher.dev/tools/) includes a Mermaid editor, a wine tavern finder and a version of Snake you play with <kbd>h</kbd> <kbd>j</kbd> <kbd>k</kbd> <kbd>l</kbd>.
 
 ### [My NixOS home lab](https://github.com/Alicimo/nix-home-server)
 
@@ -16,6 +16,4 @@ My home server runs Home Assistant, Jellyfin and a [live departure board](https:
 
 ### [Nix on the desktop](https://github.com/Alicimo/nixos-desktop)
 
-I use one Nix flake and Home Manager to share my shell, Git and Neovim setup between my NixOS desktop and my MacBook.
-
-[About me](https://tiefenbacher.dev/) · [Publications](https://tiefenbacher.dev/#publications)
+I use one Nix flake and Home Manager to share my shell, Git and Neovim setup between my NixOS desktop and my MacBook. I also run OpenCode with [my own sandbox rules](https://github.com/Alicimo/nixos-desktop/blob/main/modules/shared/programs/opencode.nix).
